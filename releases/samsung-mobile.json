@@ -1895,7 +1895,7 @@
     },
     "galaxy-a04": {
       "name": "galaxy-a04",
-      "eol": false,
+      "eol": "2026-12-02",
       "releaseLabel": "Galaxy A04"
     },
     "galaxy-a03s": {

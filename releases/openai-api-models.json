@@ -130,7 +130,7 @@
       ],
       "eoas": "2026-06-11",
       "eol": "2026-12-11",
-      "recommendedReplacement": "gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API"
+      "recommendedReplacement": "gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API"
     },
     "o3-mini": {
       "name": "o3-mini",
@@ -163,7 +163,7 @@
       ],
       "eoas": "2026-06-11",
       "eol": "2026-12-11",
-      "recommendedReplacement": "gpt-6.1-sol"
+      "recommendedReplacement": "gpt-6.2-sol"
     },
     "o1-pro": {
       "name": "o1-pro",
@@ -256,7 +256,10 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-realtime-2",
       "aliases": [
         "gpt-realtime-2"
-      ]
+      ],
+      "eoas": "2026-12-01",
+      "eol": "2027-06-01",
+      "recommendedReplacement": "gpt-realtime-2.1"
     },
     "gpt-realtime-1.5": {
       "name": "gpt-realtime-1.5",
@@ -315,9 +318,12 @@
       "releaseLabel": "GPT-Live-1",
       "link": "https://developers.openai.com/api/docs/models/gpt-live-1",
       "aliases": [
-        "gpt-live-1",
+        "gpt-live-1.1",
         "gpt-live-1"
-      ]
+      ],
+      "eoas": "2026-12-01",
+      "eol": "2027-06-01",
+      "recommendedReplacement": "gpt-live-1.1"
     },
     "gpt-image-2.6-sunburst": {
       "name": "gpt-image-2.6-sunburst",
@@ -580,7 +586,7 @@
       ],
       "eoas": "2026-10-01",
       "eol": "2027-04-01",
-      "recommendedReplacement": "gpt-6-sol"
+      "recommendedReplacement": "gpt-6.2-sol"
     },
     "gpt-5.3-chat-latest": {
       "name": "gpt-5.3-chat-latest",
@@ -684,7 +690,7 @@
       ],
       "eoas": "2026-10-01",
       "eol": "2027-04-01",
-      "recommendedReplacement": "gpt-6-sol"
+      "recommendedReplacement": "gpt-6.2-sol"
     },
     "gpt-5-pro": {
       "name": "gpt-5-pro",
@@ -695,7 +701,7 @@
       ],
       "eoas": "2026-06-11",
       "eol": "2026-12-11",
-      "recommendedReplacement": "gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API"
+      "recommendedReplacement": "gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API"
     },
     "gpt-5-nano": {
       "name": "gpt-5-nano",
@@ -750,7 +756,7 @@
       ],
       "eoas": "2026-06-11",
       "eol": "2026-12-11",
-      "recommendedReplacement": "gpt-6.1-sol"
+      "recommendedReplacement": "gpt-6.2-sol"
     },
     "gpt-4o-transcribe-diarize": {
       "name": "gpt-4o-transcribe-diarize",
