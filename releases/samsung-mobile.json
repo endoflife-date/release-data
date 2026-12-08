@@ -20,6 +20,11 @@
       "name": "z1",
       "eol": true
     },
+    "w27": {
+      "name": "w27",
+      "releaseLabel": "W27",
+      "eol": false
+    },
     "w26": {
       "name": "w26",
       "releaseLabel": "W26",
@@ -966,7 +971,7 @@
     },
     "galaxy-m04": {
       "name": "galaxy-m04",
-      "eol": false,
+      "eol": "2026-12-08",
       "releaseLabel": "Galaxy M04"
     },
     "galaxy-m02s": {
@@ -1890,7 +1895,7 @@
     },
     "galaxy-a04e": {
       "name": "galaxy-a04e",
-      "eol": false,
+      "eol": "2026-12-08",
       "releaseLabel": "Galaxy A04e"
     },
     "galaxy-a04": {
