@@ -1219,7 +1219,7 @@
     "galaxy-f70-5g": {
       "name": "galaxy-f70-5g",
       "releaseLabel": "Galaxy F70 5G",
-      "eol": false
+      "eol": "2031-10-18"
     },
     "galaxy-f62": {
       "name": "galaxy-f62",
