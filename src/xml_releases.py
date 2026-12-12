@@ -13,7 +13,14 @@ from src.common.releasedata import ProductData
 
 class _Extractor(ValueExtractor[Tag]):
     def extract_raw_value(self, entry: Tag) -> str | None:
-        selected = entry if self.selector == ":scope" else entry.select_one(self.selector)
+        if self.selector == ":scope":
+            selected = entry
+        elif self.selector.startswith(":scope + "):
+            # Some HTML feeds store a field in the element immediately following each entry.
+            selected = entry.find_next_sibling(self.selector.removeprefix(":scope + "))
+        else:
+            selected = entry.select_one(self.selector)
+
         return selected.get_text(strip=True) if selected else None
 
 
