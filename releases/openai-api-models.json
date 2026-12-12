@@ -434,6 +434,12 @@
       "eol": "2027-01-20",
       "recommendedReplacement": "gpt-audio-1.5"
     },
+    "gpt-6.3-astra": {
+      "name": "gpt-6.3-astra",
+      "releaseLabel": "GPT-6.3 Astra",
+      "link": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "aliases": []
+    },
     "gpt-6.2-sol": {
       "name": "gpt-6.2-sol",
       "releaseLabel": "GPT-6.2 Sol",
