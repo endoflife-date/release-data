@@ -98,12 +98,12 @@
     "galaxy-tab-s12-ultra": {
       "name": "galaxy-tab-s12-ultra",
       "releaseLabel": "Galaxy Tab S12 Ultra",
-      "eol": false
+      "eol": "2033-09-30"
     },
     "galaxy-tab-s12+": {
       "name": "galaxy-tab-s12+",
       "releaseLabel": "Galaxy Tab S12+",
-      "eol": false
+      "eol": "2033-09-30"
     },
     "galaxy-tab-s11-ultra": {
       "name": "galaxy-tab-s11-ultra",

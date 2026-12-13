@@ -952,7 +952,7 @@
     "galaxy-m08": {
       "name": "galaxy-m08",
       "releaseLabel": "Galaxy M08",
-      "eol": false
+      "eol": "2032-09-30"
     },
     "galaxy-m07": {
       "name": "galaxy-m07",
@@ -1310,7 +1310,7 @@
     "galaxy-f08": {
       "name": "galaxy-f08",
       "releaseLabel": "Galaxy F08",
-      "eol": false
+      "eol": "2032-09-30"
     },
     "galaxy-f07": {
       "name": "galaxy-f07",
@@ -1764,7 +1764,7 @@
     "galaxy-a18": {
       "name": "galaxy-a18",
       "releaseLabel": "Galaxy A18",
-      "eol": false
+      "eol": "2032-10-31"
     },
     "galaxy-a17-5g": {
       "name": "galaxy-a17-5g",
@@ -1851,12 +1851,12 @@
     "galaxy-a08": {
       "name": "galaxy-a08",
       "releaseLabel": "Galaxy A08",
-      "eol": false
+      "eol": "2032-09-30"
     },
     "galaxy-a07s": {
       "name": "galaxy-a07s",
       "releaseLabel": "Galaxy A07s",
-      "eol": false
+      "eol": "2032-08-31"
     },
     "galaxy-a07-5g": {
       "name": "galaxy-a07-5g",
