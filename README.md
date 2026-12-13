@@ -17,7 +17,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to contribute to the s
 
 ## Currently Updated
 
-As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automatically tracked releases:
+As of 2026-12-13, 427 of the 490 products tracked by endoflife.date have automatically tracked releases:
 
 | Product | Permalink | Auto | Method(s) |
 |---------|-----------|------|-----------|
@@ -78,7 +78,7 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | Apple tvOS | [`/tvos`](https://endoflife.date/tvos) | ✔️ | apple |
 | Apple Watch | [`/apple-watch`](https://endoflife.date/apple-watch) | ❌ |  |
 | ArangoDB | [`/arangodb`](https://endoflife.date/arangodb) | ✔️ | git |
-| Argo CD | [`/argo-cd`](https://endoflife.date/argo-cd) | ✔️ | git |
+| Argo CD | [`/argo-cd`](https://endoflife.date/argo-cd) | ✔️ | github_releases |
 | Argo Workflows | [`/argo-workflows`](https://endoflife.date/argo-workflows) | ✔️ | git |
 | Artifactory | [`/artifactory`](https://endoflife.date/artifactory) | ✔️ | version_table |
 | authentik | [`/authentik`](https://endoflife.date/authentik) | ✔️ | git |
@@ -191,8 +191,10 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | FreeBSD | [`/freebsd`](https://endoflife.date/freebsd) | ✔️ | declare, release_table, xml_releases |
 | Freedesktop SDK | [`/freedesktop-sdk`](https://endoflife.date/freedesktop-sdk) | ✔️ | git |
 | Gatekeeper | [`/gatekeeper`](https://endoflife.date/gatekeeper) | ✔️ | git |
+| GeoServer | [`/geoserver`](https://endoflife.date/geoserver) | ✔️ | git |
 | Gerrit | [`/gerrit`](https://endoflife.date/gerrit) | ✔️ | git |
 | Glasgow Haskell Compiler (GHC) | [`/ghc`](https://endoflife.date/ghc) | ✔️ | ghc-wiki, git |
+| Git | [`/git`](https://endoflife.date/git) | ✔️ | git |
 | GitHub Actions Runner Images | [`/github-actions-runner-images`](https://endoflife.date/github-actions-runner-images) | ✔️ | release_table |
 | GitLab | [`/gitlab`](https://endoflife.date/gitlab) | ✔️ | gitlab_tags |
 | GitLab Runner | [`/gitlab-runner`](https://endoflife.date/gitlab-runner) | ✔️ | gitlab_tags |
@@ -262,7 +264,7 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | Amazon Kindle | [`/kindle`](https://endoflife.date/kindle) | ❌ |  |
 | Kirby | [`/kirby`](https://endoflife.date/kirby) | ✔️ | git |
 | Knative | [`/knative`](https://endoflife.date/knative) | ✔️ | git, release_table |
-| Kong Gateway | [`/kong-gateway`](https://endoflife.date/kong-gateway) | ✔️ | git |
+| Kong Gateway | [`/kong-gateway`](https://endoflife.date/kong-gateway) | ✔️ | git, release_table |
 | Kotlin | [`/kotlin`](https://endoflife.date/kotlin) | ✔️ | github_releases |
 | Kubernetes | [`/kubernetes`](https://endoflife.date/kubernetes) | ✔️ | git |
 | Kubernetes CSI Node Driver Registrar | [`/kubernetes-csi-node-driver-registrar`](https://endoflife.date/kubernetes-csi-node-driver-registrar) | ✔️ | git |
@@ -277,6 +279,7 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | Linux Mint | [`/linuxmint`](https://endoflife.date/linuxmint) | ✔️ | release_table |
 | Liquibase | [`/liquibase`](https://endoflife.date/liquibase) | ✔️ | github_releases |
 | Liquibase Secure | [`/liquibase-secure`](https://endoflife.date/liquibase-secure) | ✔️ | json_releases, json_versions |
+| Livewire | [`/livewire`](https://endoflife.date/livewire) | ✔️ | git |
 | Apache Log4j | [`/log4j`](https://endoflife.date/log4j) | ✔️ | github_releases |
 | Logstash | [`/logstash`](https://endoflife.date/logstash) | ✔️ | github_releases |
 | Longhorn | [`/longhorn`](https://endoflife.date/longhorn) | ✔️ | git |
@@ -308,6 +311,7 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | MySQL | [`/mysql`](https://endoflife.date/mysql) | ✔️ | git |
 | Neo4j | [`/neo4j`](https://endoflife.date/neo4j) | ✔️ | declare, git, release_table |
 | Neos | [`/neos`](https://endoflife.date/neos) | ✔️ | git |
+| NestJS | [`/nestjs`](https://endoflife.date/nestjs) | ✔️ | npm |
 | NetApp ONTAP | [`/netapp-ontap`](https://endoflife.date/netapp-ontap) | ✔️ | release_table |
 | NetBackup Appliance OS | [`/netbackup-appliance-os`](https://endoflife.date/netbackup-appliance-os) | ✔️ | release_table, version_table |
 | NetBSD | [`/netbsd`](https://endoflife.date/netbsd) | ✔️ | release_table, version_table |
@@ -322,9 +326,10 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | Nomad | [`/nomad`](https://endoflife.date/nomad) | ✔️ | git, release_table |
 | Notepad++ | [`/notepad-plus-plus`](https://endoflife.date/notepad-plus-plus) | ✔️ | git |
 | NumPy | [`/numpy`](https://endoflife.date/numpy) | ✔️ | pypi |
-| Nutanix AOS | [`/nutanix-aos`](https://endoflife.date/nutanix-aos) | ✔️ | json_versions |
-| Nutanix Files | [`/nutanix-files`](https://endoflife.date/nutanix-files) | ✔️ | json_versions |
-| Nutanix Prism Central | [`/nutanix-prism`](https://endoflife.date/nutanix-prism) | ✔️ | json_versions |
+| Nura | [`/nura`](https://endoflife.date/nura) | ✔️ | release_table |
+| Nutanix AOS | [`/nutanix-aos`](https://endoflife.date/nutanix-aos) | ✔️ | json_releases, json_versions |
+| Nutanix Files | [`/nutanix-files`](https://endoflife.date/nutanix-files) | ✔️ | json_releases, json_versions |
+| Nutanix Prism Central | [`/nutanix-prism`](https://endoflife.date/nutanix-prism) | ✔️ | json_releases, json_versions |
 | Nuxt | [`/nuxt`](https://endoflife.date/nuxt) | ✔️ | npm, release_table |
 | NVIDIA Driver | [`/nvidia`](https://endoflife.date/nvidia) | ✔️ | declare, nvidia-releases |
 | NVIDIA GPUs | [`/nvidia-gpu`](https://endoflife.date/nvidia-gpu) | ❌ |  |
@@ -358,6 +363,7 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | Palo Alto Networks PAN-OS | [`/panos`](https://endoflife.date/panos) | ✔️ | release_table |
 | PCI-DSS | [`/pci-dss`](https://endoflife.date/pci-dss) | ❌ |  |
 | Perl | [`/perl`](https://endoflife.date/perl) | ✔️ | git |
+| pgAdmin | [`/pgadmin`](https://endoflife.date/pgadmin) | ✔️ | github_tags |
 | Phoenix Framework | [`/phoenix-framework`](https://endoflife.date/phoenix-framework) | ✔️ | git |
 | PHP | [`/php`](https://endoflife.date/php) | ✔️ | php |
 | phpBB | [`/phpbb`](https://endoflife.date/phpbb) | ✔️ | git |
@@ -365,7 +371,7 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | Pigeonhole | [`/pigeonhole`](https://endoflife.date/pigeonhole) | ✔️ | git |
 | Google Pixel | [`/pixel`](https://endoflife.date/pixel) | ❌ |  |
 | Google Pixel Watch | [`/pixel-watch`](https://endoflife.date/pixel-watch) | ❌ |  |
-| Plesk | [`/plesk`](https://endoflife.date/plesk) | ✔️ | plesk |
+| Plesk | [`/plesk`](https://endoflife.date/plesk) | ✔️ | xml_versions |
 | Plone | [`/plone`](https://endoflife.date/plone) | ✔️ | git, release_table |
 | pnpm | [`/pnpm`](https://endoflife.date/pnpm) | ✔️ | npm |
 | Podman | [`/podman`](https://endoflife.date/podman) | ✔️ | git |
@@ -420,7 +426,7 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | SapMachine | [`/sapmachine`](https://endoflife.date/sapmachine) | ✔️ | github_releases |
 | Scala | [`/scala`](https://endoflife.date/scala) | ✔️ | github_releases |
 | Microsoft SharePoint | [`/sharepoint`](https://endoflife.date/sharepoint) | ❌ |  |
-| Shopware | [`/shopware`](https://endoflife.date/shopware) | ✔️ | git |
+| Shopware | [`/shopware`](https://endoflife.date/shopware) | ✔️ | git, json_releases |
 | Silverstripe CMS | [`/silverstripe`](https://endoflife.date/silverstripe) | ✔️ | git, json_releases |
 | Slackware Linux | [`/slackware`](https://endoflife.date/slackware) | ✔️ | distrowatch |
 | SUSE Linux Enterprise Server | [`/sles`](https://endoflife.date/sles) | ✔️ | release_table |
@@ -450,10 +456,10 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | Symfony | [`/symfony`](https://endoflife.date/symfony) | ✔️ | git |
 | Tails | [`/tails`](https://endoflife.date/tails) | ✔️ | xml_versions |
 | Tailwind CSS | [`/tailwind-css`](https://endoflife.date/tailwind-css) | ✔️ | npm |
-| Tarantool | [`/tarantool`](https://endoflife.date/tarantool) | ✔️ | git |
+| Tarantool | [`/tarantool`](https://endoflife.date/tarantool) | ✔️ | git, release_table |
 | tarteaucitron | [`/tarteaucitron`](https://endoflife.date/tarteaucitron) | ✔️ | git |
 | Telegraf | [`/telegraf`](https://endoflife.date/telegraf) | ✔️ | git |
-| Teleport | [`/teleport`](https://endoflife.date/teleport) | ✔️ | git |
+| Teleport | [`/teleport`](https://endoflife.date/teleport) | ✔️ | git, release_table |
 | Hashicorp Terraform | [`/terraform`](https://endoflife.date/terraform) | ✔️ | git |
 | Thumbor | [`/thumbor`](https://endoflife.date/thumbor) | ✔️ | git |
 | TLS | [`/tls`](https://endoflife.date/tls) | ❌ |  |
@@ -461,12 +467,13 @@ As of 2026-10-11, 420 of the 483 products tracked by endoflife.date have automat
 | Traefik | [`/traefik`](https://endoflife.date/traefik) | ✔️ | git, release_table |
 | TrueNAS | [`/truenas`](https://endoflife.date/truenas) | ✔️ | xml_versions |
 | Twig | [`/twig`](https://endoflife.date/twig) | ✔️ | git |
-| TYPO3 | [`/typo3`](https://endoflife.date/typo3) | ✔️ | json_versions |
+| TYPO3 | [`/typo3`](https://endoflife.date/typo3) | ✔️ | json_releases, json_versions |
 | Ubuntu | [`/ubuntu`](https://endoflife.date/ubuntu) | ✔️ | declare, release_table, version_table |
 | Umbraco CMS | [`/umbraco`](https://endoflife.date/umbraco) | ✔️ | git, release_table |
 | Unity | [`/unity`](https://endoflife.date/unity) | ✔️ | unity |
 | UnrealIRCd | [`/unrealircd`](https://endoflife.date/unrealircd) | ✔️ | release_table, unrealircd |
 | Valkey | [`/valkey`](https://endoflife.date/valkey) | ✔️ | git |
+| Varnish | [`/varnish`](https://endoflife.date/varnish) | ✔️ | release_table, version_table |
 | Veeam Backup & Replication | [`/veeam-backup-and-replication`](https://endoflife.date/veeam-backup-and-replication) | ✔️ | veeam |
 | Veeam Backup for Microsoft 365 | [`/veeam-backup-for-microsoft-365`](https://endoflife.date/veeam-backup-for-microsoft-365) | ✔️ | veeam |
 | Veeam ONE | [`/veeam-one`](https://endoflife.date/veeam-one) | ✔️ | veeam |
