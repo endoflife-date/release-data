@@ -1,5 +1,9 @@
 {
   "releases": {
+    "9.0": {
+      "name": "9.0",
+      "releaseDate": "2026-12-18"
+    },
     "8.3": {
       "name": "8.3",
       "releaseDate": "2024-10-07",
