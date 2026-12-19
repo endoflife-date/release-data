@@ -13,6 +13,7 @@ class Git:
     def __init__(self, url: str) -> None:
         self.url: str = url
         self.repo_dir: Path = Path(f"~/.cache/git/{sha1(url.encode()).hexdigest()}").expanduser()
+        self._fetched_branches: set[str] = set()
 
     def _run(self, args: list[str]) -> list:
         """Run git command and return command result as a list of lines.
@@ -71,6 +72,7 @@ class Git:
             "-c", "extensions.partialClone=true",
             "fetch", "--filter=blob:none", "--depth", "1", "origin", *refspecs,
         ])
+        self._fetched_branches.update(branches)
 
     def checkout(self, branch: str, file_list: list[str] = None) -> None:
         """Checks out a branch
@@ -80,12 +82,10 @@ class Git:
         if file_list:
             # --skip-checks needed to avoid error when file_list contains a file
             self._run(["sparse-checkout", "set", "--skip-checks", *file_list])
-        # The branch may already have been fetched (e.g. by fetch_branches), in which
-        # case a second fetch would just waste a network round-trip.
-        if not self._has_remote_branch(branch):
-            self._run(["fetch", "--filter=blob:none", "--depth", "1", "origin", branch])
-        self._run(["checkout", branch])
-
-    def _has_remote_branch(self, branch: str) -> bool:
-        child = run(["git", "rev-parse", "--verify", "--quiet", f"refs/remotes/origin/{branch}"], cwd=self.repo_dir)
-        return child.returncode == 0
+        # Cached remote-tracking refs may be stale, so fetch each branch at least once
+        # per updater run. If fetch_branches() already fetched it, avoid another request.
+        if branch not in self._fetched_branches:
+            self.fetch_branches([branch])
+        # Reset an existing local branch too; checkout alone would leave it at its
+        # previously cached commit even after the remote-tracking ref was refreshed.
+        self._run(["checkout", "-B", branch, f"origin/{branch}"])
