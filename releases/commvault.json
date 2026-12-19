@@ -3,29 +3,34 @@
     "11.46": {
       "name": "11.46",
       "releaseDate": "2026-07-15",
-      "latest": "11.46.40",
-      "latestReleaseDate": "2026-10-15"
+      "latest": "11.46.60",
+      "latestReleaseDate": "2026-12-31"
+    },
+    "11.45": {
+      "name": "11.45",
+      "releaseDate": "2026-12-15",
+      "eol": "2027-12-15"
     },
     "11.44": {
       "name": "11.44",
       "releaseDate": "2026-06-15",
       "eol": "2028-12-15",
-      "latest": "11.44.30",
-      "latestReleaseDate": "2026-11-03"
+      "latest": "11.44.37",
+      "latestReleaseDate": "2026-12-01"
     },
     "11.40": {
       "name": "11.40",
       "releaseDate": "2025-06-15",
       "eol": "2027-12-15",
-      "latest": "11.40.83",
-      "latestReleaseDate": "2026-11-03"
+      "latest": "11.40.88",
+      "latestReleaseDate": "2026-12-01"
     },
     "11.36": {
       "name": "11.36",
       "releaseDate": "2024-08-15",
       "eol": "2027-06-15",
-      "latest": "11.36.130",
-      "latestReleaseDate": "2026-11-03"
+      "latest": "11.36.134",
+      "latestReleaseDate": "2026-12-01"
     }
   },
   "versions": {}
