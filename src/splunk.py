@@ -1,5 +1,6 @@
 import re
 from collections import defaultdict
+from urllib.parse import urljoin
 
 from src.common import dates, http
 from src.common.endoflife import AutoConfig, ProductFrontmatter
@@ -20,21 +21,26 @@ def get_latest_minor_versions(versions: list[str]) -> list[str]:
         version_groups['.'.join(version[:2])].append(version)
 
     # For each group, find the version with the highest patch version
-    return ['.'.join(max(version_group, key=lambda v: int(v[2]))) for version_group in version_groups.values()]
+    return ['.'.join(max(version_group, key=lambda v: int(v[2]) if len(v) > 2 else 0))
+            for version_group in version_groups.values()]
 
 
 def update(_product: ProductFrontmatter, config: AutoConfig) -> None:
     with (ProductData(config.product) as product_data):
-        html = http.fetch_html_js(config.url)
+        user_agent = config.data.get("user_agent", http.FIREFOX_USER_AGENT)
+        html = http.fetch_html_js(config.url, user_agent=user_agent)
 
-        all_versions = [option['value'] for option in html.select("select#version-select > option")]
-        all_versions = [v for v in all_versions if v != "DataMonitoringAppPreview"]
+        version_urls = {
+            option.get_text(strip=True): urljoin(config.url, option['value'])
+            for option in html.select("select#version-select > option")
+            if re.fullmatch(r"\d+\.\d+(?:\.\d+)*", option.get_text(strip=True))
+        }
+        all_versions = list(version_urls)
 
-        # Latest minor release notes contains release notes for all previous minor versions.
-        # For example, 9.0.5 release notes also contains release notes for 9.0.0 to 9.0.4.
+        # Each release-note page contains all patch releases for that minor version.
         latest_minor_versions = get_latest_minor_versions(all_versions)
-        for url in [f"{config.url}/{v}/ReleaseNotes/MeetSplunk" for v in latest_minor_versions]:
-            html = http.fetch_html_js(url, user_agent=http.FIREFOX_USER_AGENT)
+        for version in latest_minor_versions:
+            html = http.fetch_html_js(version_urls[version], user_agent=user_agent)
             for (version_str, date_str) in VERSION_DATE_PATTERN.findall(html.text):
                 version_str = f"{version_str}.0" if len(version_str.split(".")) == 2 else version_str  # convert x.y to x.y.0
                 date = dates.parse_date(date_str)
