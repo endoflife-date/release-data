@@ -105,7 +105,7 @@ def fetch_html_js(url: str, user_agent: str = ENDOFLIFE_BOT_USER_AGENT, headless
         context.set_extra_http_headers({'User-Agent': user_agent})
 
         try:
-            page = browser.new_page()
+            page = context.new_page()
             start = time.perf_counter()
             response = page.goto(url, wait_until=wait_until)
             elapsed = time.perf_counter() - start
