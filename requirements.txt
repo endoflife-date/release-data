@@ -3,7 +3,7 @@ deepdiff==9.2.1 # used in update-release-data.py
 html5lib==1.1 # used in conjunction with beautifulsoup4
 jsonpath-ng==1.17.0 # used by json_releases.py
 lxml==6.2.1 # used by BeautifulSoup to parse XML
-mwparserfromhell==0.7.2 # used in unrealircd.py
+mwparserfromhell==0.7.3 # used in unrealircd.py
 openpyxl==3.1.5 # used by spreadsheet_releases.py
 packaging==26.4 # used in update-product-data.py
 playwright==1.65.3 # used by a few scripts to parse html
