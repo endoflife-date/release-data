@@ -12,7 +12,15 @@ def update(_product: ProductFrontmatter, config: AutoConfig) -> None:
     with ProductData(config.product) as product_data:
         html = http.fetch_html(f"{config.url}/current/release-notes/relnotes.html")
 
-        minor_versions = [options["value"] for options in html.select_one(".version_list").select("option")]
+        version_list = html.select_one(".version_list")
+        if version_list is None:
+            version_template = html.find("template", id="page-versions")
+            version_list = version_template.select_one(".version_list") if version_template else None
+        if version_list is None:
+            message = "could not find the version selector on the release notes page"
+            raise ValueError(message)
+
+        minor_versions = [option["value"] for option in version_list.select("option")]
         minor_version_urls = [f"{config.url}/{minor}/release-notes/relnotes.html" for minor in minor_versions]
 
         for minor_version in http.fetch_urls(minor_version_urls):
