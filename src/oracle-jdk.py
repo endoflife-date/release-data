@@ -15,10 +15,12 @@ def update(_product: ProductFrontmatter, config: AutoConfig) -> None:
         for row in soup.select('#released tr'):
             version_cell = row.select_one('td.anchor')
             if version_cell:
-                version = version_cell.attrs['id']
                 date_str = row.select('td, th')[1].text
                 date = dates.parse_date(date_str) if date_str else previous_date
-                product_data.declare_version(version, date)
+                versions = [version_cell['id']]
+                versions.extend(span['id'] for span in row.select('span[id]'))
+                for version in dict.fromkeys(versions):
+                    product_data.declare_version(version, date)
                 previous_date = date
 
         product_data.remove_version('1.0_alpha')  # the only version we don't want, a regex is not needed
