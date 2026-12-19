@@ -10,7 +10,7 @@ def update(_product: ProductFrontmatter, config: AutoConfig) -> None:
         git = Git(config.url)
         git.setup(bare=True)
 
-        tags = git.list_tags()
+        tags = git.list_tags(use_git_user_agent=config.data.get("use_git_user_agent", False))
         for tag, date_str in tags:
             if (version_match := config.first_match(tag)):
                 version = config.render(version_match)

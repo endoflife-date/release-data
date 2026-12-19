@@ -38,17 +38,20 @@ class Git:
             self._run(["remote", "add", "origin", self.url])
 
     # See https://stackoverflow.com/a/65746233/374236
-    def list_tags(self) -> list[tuple[str, str]]:
-        """Fetch and return tags matching the given`pattern`"""
+    def list_tags(self, use_git_user_agent: bool = False) -> list[tuple[str, str]]:
+        """Fetch and return tags, optionally using Git's native HTTP user agent."""
         # See https://stackoverflow.com/a/65746233/374236
         # The extensions.partialClone and http.userAgent settings only need to apply to this
         # fetch, so they're passed as one-off `-c` overrides instead of persisted `git config`
         # calls, saving two extra subprocess invocations.
         # Using --force to avoid error like "would clobber existing tag".
         # See https://stackoverflow.com/questions/58031165/how-to-get-rid-of-would-clobber-existing-tag.
+        fetch_args = ["-c", "extensions.partialClone=true"]
+        if not use_git_user_agent:
+            fetch_args.extend(["-c", f"http.userAgent={http.ENDOFLIFE_BOT_USER_AGENT}"])
+
         self._run([
-            "-c", "extensions.partialClone=true",
-            "-c", f"http.userAgent={http.ENDOFLIFE_BOT_USER_AGENT}",
+            *fetch_args,
             "fetch", "--force", "--tags", "--filter=blob:none", "--depth=1", "origin",
         ])
         tags_with_date = self._run(["tag", "--list", "--format=%(refname:strip=2) %(creatordate:short)"])
