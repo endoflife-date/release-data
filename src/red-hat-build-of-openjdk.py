@@ -14,7 +14,7 @@ The release date of a version is the date of the earliest errata shipping it.
 The mapping between release cycles and RPM package names is given by the `packages` configuration.
 """
 
-PAGE_SIZE = 100  # maximum number of errata fetched for each package, assumes newest-first odering
+PAGE_SIZE = 100
 
 
 def _version_pattern(package: str) -> re.Pattern:
@@ -24,19 +24,24 @@ def _version_pattern(package: str) -> re.Pattern:
 
 def _fetch_versions(base_url: str, package: str) -> dict[str, dict]:
     pattern = _version_pattern(package)
-    errata = http.fetch_json(f"{base_url}?package={package}&per_page={PAGE_SIZE}")
-
     versions = {}
-    for entry in errata:
-        date = dates.parse_datetime(entry["released_on"])
-        for released_package in entry["released_packages"]:
-            match = pattern.match(released_package)
-            if not match:
-                continue
+    page = 1
+    while True:
+        errata = http.fetch_json(f"{base_url}?package={package}&per_page={PAGE_SIZE}&page={page}")
+        for entry in errata:
+            date = dates.parse_datetime(entry["released_on"])
+            for released_package in entry["released_packages"]:
+                match = pattern.match(released_package)
+                if not match:
+                    continue
 
-            version = match["version"]
-            if version not in versions or date < versions[version]:
-                versions[version] = date
+                version = match["version"]
+                if version not in versions or date < versions[version]:
+                    versions[version] = date
+
+        if len(errata) < PAGE_SIZE:
+            break
+        page += 1
 
     return versions
 
