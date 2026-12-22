@@ -452,6 +452,12 @@
       "link": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
       "aliases": []
     },
+    "gpt-6.2-cyber": {
+      "name": "gpt-6.2-cyber",
+      "releaseLabel": "GPT-6.2 Cyber",
+      "link": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber",
+      "aliases": []
+    },
     "gpt-6.2-astra": {
       "name": "gpt-6.2-astra",
       "releaseLabel": "GPT-6.2 Astra",
