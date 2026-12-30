@@ -1558,7 +1558,7 @@
     "galaxy-a56-5g": {
       "name": "galaxy-a56-5g",
       "releaseLabel": "Galaxy A56 5G",
-      "eol": "2031-03-28"
+      "eol": "2032-03-31"
     },
     "galaxy-a55-5g": {
       "name": "galaxy-a55-5g",
@@ -1783,7 +1783,7 @@
     },
     "galaxy-a16": {
       "name": "galaxy-a16",
-      "eol": "2030-11-20",
+      "eol": "2031-08-31",
       "releaseLabel": "Galaxy A16"
     },
     "galaxy-a15-5g": {
@@ -1871,7 +1871,7 @@
     "galaxy-a06-5g": {
       "name": "galaxy-a06-5g",
       "releaseLabel": "Galaxy A06 5G",
-      "eol": "2031-02-19"
+      "eol": "2030-03-31"
     },
     "galaxy-a06": {
       "name": "galaxy-a06",
